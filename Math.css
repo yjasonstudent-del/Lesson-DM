@@ -1,0 +1,24 @@
+body {
+  background-color: #eef4ff;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.35), rgba(255, 255, 255, 0.35)),
+    url("math-bg.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.llo-banner {
+  position: relative;
+}
+
+.back-home-btn {
+  position: fixed !important;
+  top: 24px !important;
+  right: 24px !important;
+  left: auto !important;
+  bottom: auto !important;
+  z-index: 999 !important;
+  transform: none !important;
+}
