@@ -2,7 +2,7 @@ body {
   background-color: #eef4ff;
   background-image:
     linear-gradient(rgba(255, 255, 255, 0.35), rgba(255, 255, 255, 0.35)),
-    url("/M1.jpg");
+    url("M1.jpg");
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -17,56 +17,12 @@ body {
   position: fixed !important;
   top: 24px !important;
   right: 24px !important;
-  left: auto !important;  
+  left: auto !important;
   bottom: auto !important;
   z-index: 999 !important;
   transform: none !important;
 }
-.pdf-archive {
-  margin-top: 24px;
-}
 
-.pdf-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-  gap: 14px;
-}
-
-.pdf-box {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  padding: 16px;
-  border: 1px solid rgba(255, 255, 255, 0.16);
-  border-radius: 12px;
-  text-decoration: none;
-  color: inherit;
-  transition: transform 0.15s ease, border-color 0.15s ease;
-}
-
-.pdf-box:hover,
-.pdf-box:focus-visible {
-  transform: translateY(-2px);
-  border-color: rgba(129, 140, 248, 0.8);
-  outline: none;
-}
-
-.pdf-year {
-  align-self: flex-start;
-  padding: 2px 10px;
-  border-radius: 999px;
-  font-size: 0.85rem;
-  font-weight: 700;
-  background: rgba(129, 140, 248, 0.2);
-}
-
-.pdf-label {
-  font-size: 0.98rem;
-  font-weight: 500;
-}
 /* Keep the PDF section full-width inside .llo-section on subpages */
 body:has(.back-home-btn) .llo-section {
   max-width: 1120px;
@@ -138,4 +94,10 @@ body:has(.back-home-btn) .llo-section {
   font-weight: 600;
   color: var(--text-dark);
   line-height: 1.35;
+}
+
+@media (max-width: 820px) {
+  body {
+    background-attachment: scroll;
+  }
 }
